@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thendral Organics - Organic Food Shop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="header-container">
+            <p class="shop-name">Thendral Organics</p>
+
+            <nav aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="cart-summary" aria-label="Shopping cart summary">
+                <span>Cart:</span>
+                <span id="cart-count">0</span>
+                <span>items | ₹</span>
+                <span id="cart-total">0.00</span>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section class="hero" id="home">
+            <h1>Fresh and Healthy Organic Products</h1>
+            <p>Discover natural millets, cold-pressed oils and spices sourced from local farms.</p>
+            <a class="shop-button" href="#products">Shop Now</a>
+        </section>
+
+        <section class="products-section" id="products">
+            <h2>Our Organic Products</h2>
+
+            <div class="product-controls">
+                <label for="search-input">Search products</label>
+                <input
+                    type="search"
+                    id="search-input"
+                    name="search"
+                    placeholder="Search for a product by name"
+                >
+
+                <div id="filter-buttons" aria-label="Filter products by category">
+                    <button type="button" class="active" aria-pressed="true">All</button>
+                    <button type="button" aria-pressed="false">Millets</button>
+                    <button type="button" aria-pressed="false">Oils</button>
+                    <button type="button" aria-pressed="false">Spices</button>
+                    <button type="button" aria-pressed="false">Snacks</button>
+                </div>
+
+                <p id="result-count" aria-live="polite">Loading products...</p>
+                <p id="status" aria-live="polite"></p>
+            </div>
+
+            <div id="product-grid"></div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>About Thendral Organics</h2>
+            <p>We support healthy living by offering carefully sourced organic foods from trusted local farmers in and around Coimbatore.</p>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Visit or Contact Us</h2>
+        <address>
+            <p>Address: 12, Gandhipuram, Coimbatore – 641012</p>
+            <p>WhatsApp: <a href="https://wa.me/919876543210">+91 98765 43210</a></p>
+        </address>
+        <p>&copy; 2026 Thendral Organics. All rights reserved.</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
