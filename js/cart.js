@@ -35,3 +35,10 @@ function renderCart() {
   document.getElementById("cart-count").textContent = itemCount;
   document.getElementById("cart-total").textContent = "₹" + getCartTotal().toFixed(2);
 }
+
+window.ThendralCart = {
+  addToCart: addToCart,
+  removeFromCart: removeFromCart,
+  getCartTotal: getCartTotal,
+  renderCart: renderCart
+};
