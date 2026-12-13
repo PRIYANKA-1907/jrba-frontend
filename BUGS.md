@@ -4,3 +4,4 @@
 |---|---|---|---|---|---|
 | 1 | addToCart | Adding a known product could create incorrect cart matching | `item.id = product.id` assigned a value instead of comparing IDs | Changed it to `item.id === product.id` | Reviewed `addToCart` and tested matching the same product ID |
 | 2 | addToCart | Adding the same product more than once did not increase its quantity | `existing.qty + 1` calculated but did not store the new quantity | Changed it to `existing.qty += 1` | Tested by adding the same product twice and checking quantity |
+| 3 | removeFromCart | Removing one item could also remove items after it | `cart.splice(index)` removed every item from the matching index onward | Changed it to `cart.splice(index, 1)` and checked for `index !== -1` | Tested by removing one item while another item remained |
