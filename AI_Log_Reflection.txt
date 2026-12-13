@@ -1,0 +1,3 @@
+AI helped me most by producing the initial HTML and CSS structure, implementing JavaScript filtering and cart behaviour, and identifying accessibility improvements.
+A weak AI answer initially claimed Task 4 was complete without first verifying the starter commit and exact Fix: commit names; I identified this by checking the Git history and corrected the log and commit review.
+Next time, I will verify exact prompts, source data, browser test results, and Git diffs before marking any AI-assisted work as complete.

@@ -1,0 +1,78 @@
+﻿"Entry","Date","Task","Exact Prompt","AI-Generated Output or Assistance","Testing Method","Correct? (Yes/No/Partially)","Required Changes / Observations","Where AI Helped Most","One AI Mistake or Weak Answer","What I Will Do Differently"
+"1","2026-12-13","Task 1","I am a fresher front-end developer working on my JRBA practical assessment. I need to build a responsive organic food shopping website for a fictional shop named Thendral Organics using only HTML and CSS. Do not use React, Bootstrap, Tailwind, jQuery, or any other framework.
+
+Please generate the complete code for the following files: index.html and css/style.css.
+
+Follow these requirements:
+
+1. Use semantic HTML elements such as header, nav, main, section, article, and footer.
+2. Use exactly one h1 heading.
+3. Create a header with the shop name, navigation links, and cart summary.
+4. Create a hero section with a heading, tagline, and Shop Now link.
+5. Create a products section with a search box, category filter buttons, result count, and product grid.
+6. Include all required IDs from the assessment.
+7. Create a sample product card.
+8. Add the required shop address, WhatsApp number, and copyright in the footer.
+9. Make the layout responsive using CSS Grid: one column below 600px, two columns from 600px, and four columns from 1024px.
+10. Use CSS variables for the required brand colours.
+Give me complete working files and explain how to test the layout at 360px, 768px, and 1280px.","Generated the complete index.html and css/style.css with semantic structure, required IDs, responsive Grid breakpoints, CSS variables, and a sample product card.","Checked HTML and CSS diagnostics, opened the page through Live Server, and manually checked the layout at 360px, 768px, and 1280px.","Yes","Preserved the required structure and styling without using frameworks.","AI helped most with building the initial HTML and CSS structure.","AI initially gave shortened or reconstructed testing summaries instead of preserving exact evidence.","I will retain exact prompts and verified testing evidence before recording future AI entries."
+"2","2026-12-13","Task 2","Create data/products.json using the exact 10 product records provided in my JRBA assessment. Preserve all product IDs, names, categories, prices, and stock values without changing them.
+
+Then implement all remaining Task 2 requirements in js/app.js and the necessary files using plain JavaScript only.
+
+Requirements:
+
+1. Load products using fetch() and async/await.
+2. Display a loading message while products are loading.
+3. Dynamically create product cards inside product-grid.
+4. Remove the static sample product card from index.html.
+5. Add product search with case-insensitive matching.
+6. Add category filtering for All, Millets, Oils, Spices, and Snacks.
+7. Make search and category filtering work together.
+8. Display the result count.
+9. Display a no-results message when no products match.
+10. Format prices in Indian Rupees.
+11. Display out-of-stock labels and disable Add to Cart buttons.
+12. Display the required error message if product loading fails.
+Please preserve my existing layout and file structure. Give me complete code for the relevant files and explain how to test each feature step by step.","Created data/products.json with the exact 10 products and implemented fetch/async loading, dynamic cards, combined search and filtering, Indian currency formatting, no-results and error messages, stock labels, and cart actions.","Verified all 10 products loaded; tested millet search, Oils plus sesame search, cart updates, out-of-stock buttons, chocolate no-results, and product loading error handling.","Yes","Preserved exact product data and existing layout; no framework was introduced.","AI helped most with fetch, filtering, and cart integration.","AI initially did not have the exact PDF product list and could not safely complete that part until the exact records were provided.","I will supply exact source data before AI generation and verify every generated field against it."
+"3","2026-12-13","Task 3","Please review my complete Thendral Organics project against the accessibility requirements in my original JRBA assessment PDF.
+
+Check the following:
+
+1. Appropriate alt text for product images.
+2. Visible label for the search input.
+3. aria-pressed attributes for category filter buttons.
+4. aria-live for result count and status messages.
+5. Keyboard navigation and visible focus styles.
+6. Sufficient colour contrast.
+7. Accessible out-of-stock information.
+8. Lighthouse Accessibility score of at least 90.
+Identify missing requirements first. Then suggest the necessary changes without overwriting my existing working code.
+
+Explain each accessibility improvement in simple English and guide me through keyboard testing and Chrome Lighthouse Accessibility testing.
+
+Do not claim that the project is accessible until the changes have been tested.","Added descriptive product image alt text, out-of-stock accessible labels, a skip-navigation link, visible keyboard focus, aria-live status updates, and accessibility documentation.","Used Tab and Enter for keyboard testing and ran Chrome Lighthouse Accessibility testing. The recorded score was 100.","Yes","All tested accessibility additions preserve the existing responsive design.","AI helped most with identifying and implementing accessibility improvements.","AI initially used role=img placeholders instead of real img elements, so it was corrected to use img elements with alt text.","I will verify generated accessibility claims with the browser and Lighthouse before documenting them as complete."
+"4","2026-12-13","Task 4 - Starter and Bug 1","I am completing Task 4 of my JRBA Front-End Developer assessment.
+
+Use the exact buggy starter cart.js code from page 9 of my assessment PDF.
+
+The assessment requires six bugs to be fixed individually.
+
+Important instructions:
+
+1. Preserve the function names addToCart, removeFromCart, getCartTotal, and renderCart.
+2. Do not rewrite the entire file.
+3. Find and explain one bug at a time.
+4. Explain why the bug occurs.
+5. Show only the required change for the current bug.
+6. Tell me how to test the fix in the browser or Console.
+7. Wait for my confirmation before moving to the next bug.
+8. After each successful fix, guide me to create a separate Git commit starting with Fix:
+9. Keep the initial buggy starter file in a separate commit with the message Add starter cart.js (with bugs).
+10. Update BUGS.md with all six bugs, their causes, fixes, and testing methods.
+I am a beginner, so explain every change in simple English. Do not proceed to another bug until I confirm that the current bug is fixed and tested.
+
+Exact Bug 1 prompt sequence: also use `item.id = product.id` only for the bugged find comparison and wait for confirmation.","Applied the six-cart-bug debugging sequence and reconstructed separate Task 4 commits in Git; Bug 1 changed the ID assignment to strict comparison.","Reviewed actual source differences and Git history, then validated JavaScript diagnostics. Browser evidence for each bug should be confirmed before marking as fully tested.","Partially","The Git history required exact starter and Fix: commit names; the current history was reconstructed and should be checked against the assessment PDF.","AI helped most with analysing the starter cart and creating isolated fixes.","AI initially described the Git history as complete before the required starter commit and Fix: prefixes were present.","I will verify commit names and diffs before claiming Task 4 is complete."
+"5","2026-12-13","Task 4 - Bug 2","Continue with bug 2 only.","Changed existing qty expression to increment the existing cart item quantity.","Testing description already recorded: added the same product twice and checked that quantity and cart total increased. Exact testing confirmation prompt unavailable.","Yes","The exact original chat confirmation prompt could not be independently verified.","AI helped isolate and explain the quantity increment fix.","The exact original prompt sequence was not independently available before record review.","Verify exact prompt and confirmation text from chat history before final submission."
+"6","2026-12-13","Task 4 - Bugs 3-6","Fix cart bugs 3, 4, 5, and 6 one at a time.","Fixed one-item removal, the cart total loop boundary, quantity-based cart count, and removal display refresh; documented the fixes.","Testing descriptions already recorded: checked removal behavior, loop boundary, quantity count, and cart refresh. Exact testing confirmation prompts unavailable.","Partially","Browser confirmation prompts and exact original chat wording could not be independently verified.","AI helped identify and isolate the remaining cart bugs.","Later bug interactions were combined and exact confirmation evidence was not retained.","Record each prompt and confirmation separately with its Git commit and test result."
+"7","2026-12-13","Task 5 - AI log and reflection","Missing exact original prompt text; use only the verified Task 5 instruction context and do not reconstruct unavailable wording.","Prepared and corrected the AI Usage Log CSV and three-line reflection.","Parsed the CSV, counted six or more entries, counted three reflection lines, and checked file diagnostics.","Partially","Replace missing prompt text only from the original chat record before submission.","AI helped organize the log, reflection, and missing-information fields.","The initial log used shortened and reconstructed prompt text.","Use exact copied prompts and mark unavailable content explicitly."
