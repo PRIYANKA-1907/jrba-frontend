@@ -2,3 +2,4 @@
 
 | # | Function | What the user sees | Cause in the code | Fix | How I found it |
 |---|---|---|---|---|---|
+| 1 | addToCart | Adding a known product could create incorrect cart matching | `item.id = product.id` assigned a value instead of comparing IDs | Changed it to `item.id === product.id` | Reviewed `addToCart` and tested matching the same product ID |
