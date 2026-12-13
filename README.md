@@ -2,6 +2,11 @@
 
 A responsive organic shopping website for Thendral Organics built with HTML, CSS, and vanilla JavaScript.
 
+## Links
+
+- GitHub repository: https://github.com/PRIYANKA-1907/jrba-frontend
+- Live website: https://priyanka-1907.github.io/jrba-frontend/
+
 ## Project Structure
 
 ```
